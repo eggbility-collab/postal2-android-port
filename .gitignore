@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+
+# Local game files — NEVER commit proprietary game data
+postal2/
+GameData/
+*.pak
+*.u
+*.utx
+*.umx
+*.ukx
+*.uax
+*.exe
+*.dll
